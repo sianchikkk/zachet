@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="kar.css">
+    <script src="niki.js" defer></script>
+</head>
+
+<body>
+    <div class="main cont">
+        <h1>Каталог оборудования</h1>
+        <div class="filtrr">
+            <label>
+                Категория
+                <select id="categoryfilterr">
+                    <option value="all">Все категории</option>
+                    <option value="Видео">Видео</option>
+                    <option value="Аудио">Аудио</option>
+                    <option value="Освещение">Освещение</option>
+                </select>                
+            </label>
+        </div>
+
+        <label class="checkboxiki">
+            <input type="checkbox" id="filtrcheckboxik">
+            Только в наличии
+        </label>
+
+        <div id="cataloglistik" class="catalog-listika"></div>
+
+        <div class="items">
+            <button id="bntitems" class="bntitemik">Показать названия</button>
+            <p id="itemOutput" class="item-output"></p>
+        </div>
+
+        <div class="search">
+            <h3>Поиск по инвентарному коду</h3>
+            <label for="search">Код</label>
+            <input type="text" id="search" placeholder="Введи код">
+            <button  id="findBtn">Найти</button>
+            <div id="searchOutput"></div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

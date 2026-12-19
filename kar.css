@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #c78cc4;
+    color: #1a1a1a;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.main.cont {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 5px 15px rgba(83, 6, 228, 0.06);
+}
+
+h1 {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.filtrr {
+    display: inline-block;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+.filtrr select {
+    padding: 8px 12px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fafafa;
+    margin-left: 8px;
+}
+
+.checkboxiki {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.checkboxiki input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #1a1a1a;
+}
+
+.catalog-listika {
+    border-top: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 12px 6px;
+    font-size: 15px;
+}
+
+.row p:first-child {
+    font-weight: 600;
+}
+
+.items {
+    margin-bottom: 20px;
+   
+}
+
+.bntitemik {
+    padding: 10px 16px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    background: #fafafa;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.item-output {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #dd0404;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 24px 0;
+}
+
+.search label {
+    font-size: 15px;
+    margin-right: 8px;
+}
+
+#search {
+    padding: 10px 14px;
+    border: 1.5px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #fafafa;
+    width: 180px;
+}
+
+#findBtn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #1a1a1a;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+#searchOutput {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: 10px;
+    background: #f5f5f7;
+    font-size: 15px;
+}
+
+#searchOutput:empty {
+    display: none;
+}
+
+#searchOutput p:first-child {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
